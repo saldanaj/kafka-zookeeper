@@ -1,0 +1,25 @@
+﻿# Docker
+.docker/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kafka data (if mounted as volumes)
+kafka-data/
+zookeeper-data/
